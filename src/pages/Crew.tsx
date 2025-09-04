@@ -16,12 +16,12 @@ const Crew = ({ data }) => {
         />
       </div>
       <div className="flex-1 mt-8 lg:mt-0 lg:mr-24 text-center lg:text-left">
-        <h2 className="text-xl md:text-3xl font-light uppercase tracking-widest text-gray-400 mb-8">
+        <h2 className="text-xl  font-barlow-condensed md:text-3xl font-light uppercase tracking-widest text-gray-400 mb-8">
           <span className="font-bold mr-2 text-gray-500">02</span> Meet your crew
         </h2>
-        <p className="uppercase text-2xl md:text-4xl font-light text-gray-400">{currentCrew.role}</p>
-        <h1 className="text-4xl md:text-6xl font-bold uppercase mt-2">{currentCrew.name}</h1>
-        <p className="mt-4 text-gray-300 max-w-lg leading-relaxed">{currentCrew.bio}</p>
+        <p className="uppercase text-2xl md:text-4xl font-light font-bellefair text-gray-400">{currentCrew.role}</p>
+        <h1 className="text-4xl md:text-6xl font-bold uppercase mt-2 font-bellefair">{currentCrew.name}</h1>
+        <p className="mt-4 text-gray-300 max-w-lg leading-relaxed font-barlow">{currentCrew.bio}</p>
         <div className="flex justify-center lg:justify-start mt-8 space-x-4">
           {data.map((crewMember, index) => (
             <button

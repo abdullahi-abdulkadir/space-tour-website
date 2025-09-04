@@ -23,7 +23,7 @@ const Header = ({ currentPage, setCurrentPage }) => {
   return (
     <header className="flex items-center justify-between p-6 relative z-50">
       <h1 className="">
-       <img src={logo} alt="Logo" className="w-12 h-12" />
+       <img src={logo} alt="Logo" className="w-46px h-48px" />
       </h1>
 
       {/* Hamburger Menu Button for mobile */}
@@ -45,7 +45,7 @@ const Header = ({ currentPage, setCurrentPage }) => {
             onClick={() => setCurrentPage(page)}
             className={`
               uppercase font-light tracking-widest text-sm md:text-base transition-all duration-300
-              ${currentPage === page ? 'text-white border-b-2 border-white' : 'text-gray-400 hover:text-white'}
+              ${currentPage === page ? 'text-white border-b-2 border-white' : 'text-gray-400 hover:text-white  font-normal font-barlow condensed'}
             `}
           >
             <span className="font-bold mr-2">{getPageNumber(page)}</span>

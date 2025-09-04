@@ -17,7 +17,13 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        'barlow': ['Barlow', 'sans-serif'],
+        'bellefair': ['Bellefair', 'serif'],
+        'barlow-condensed': ['Barlow Condensed', 'sans-serif'],
+      },
+    },
   },
   plugins: [],
 }
